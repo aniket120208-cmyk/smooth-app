@@ -1,5 +1,22 @@
 # Changelog
 
+## [4.25.1](https://github.com/openfoodfacts/smooth-app/compare/v4.25.0...v4.25.1) (2026-12-20)
+
+
+### 🐛 Bug Fixes
+
+* send Robotoff brand answers from the basic details screen ([#8185](https://github.com/openfoodfacts/smooth-app/issues/8185)) ([2744a28](https://github.com/openfoodfacts/smooth-app/commit/2744a285b483109df6a829115ed8b004337e135c))
+
+
+### 🤖 Automation
+
+* skip add-to-project workflow for Dependabot PRs ([#8231](https://github.com/openfoodfacts/smooth-app/issues/8231)) ([8e7738b](https://github.com/openfoodfacts/smooth-app/commit/8e7738b35904ac557a42748b9913e67aff96ef5c))
+
+
+### 🛠 Miscellaneous
+
+* **deps:** bump googleapis/release-please-action ([#8226](https://github.com/openfoodfacts/smooth-app/issues/8226)) ([af09ae3](https://github.com/openfoodfacts/smooth-app/commit/af09ae30b68ebae4c01c0a33c02a73558730c13b))
+
 ## [4.25.0](https://github.com/openfoodfacts/smooth-app/compare/v4.24.0...v4.25.0) (2026-12-15)
 
 
